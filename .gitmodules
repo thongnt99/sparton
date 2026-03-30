@@ -1,0 +1,3 @@
+[submodule "gpu-kernel-skills"]
+	path = gpu-kernel-skills
+	url = https://github.com/Shekswess/gpu-kernel-skills
